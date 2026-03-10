@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warung Fotocopy - Solusi Lengkap Fotocopy & ATK Termurah</title>
+    <meta
+      name="description"
+      content="Warung Fotocopy menyediakan layanan fotocopy, cetak warna, laminating, jilid, dan penjualan ATK dengan harga kompetitif dan kualitas terjamin."
+    />
+    <meta
+      name="keywords"
+      content="fotocopy, cetak warna, laminating, jilid, ATK, Tangerang"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Warung Fotocopy - Solusi Lengkap Fotocopy & ATK Termurah"
+    />
+    <meta
+      property="og:description"
+      content="Layanan fotocopy, cetak warna, laminating, jilid, dan penjualan ATK berkualitas dengan harga terjangkau."
+    />
+    <meta property="og:url" content="https://warungfotocopy.com" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%23E41E3F'>📄</text></svg>"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <link href="./assets/css/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-white text-accent-900 font-sans">
+    <!-- Navigation Bar -->
+    <nav
+      class="sticky top-0 z-50 bg-white border-b-2 border-accent-100 shadow-sm"
+    >
+      <div class="container-main flex items-center justify-between h-20">
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+          <span class="text-3xl">📄</span>
+          <div>
+            <h2 class="font-heading font-bold text-accent-900">
+              Warung Fotocopy
+            </h2>
+            <p class="text-xs text-accent-600">Solusi Lengkap Fotocopy & ATK</p>
+          </div>
+        </div>
+
+        <!-- Menu Hamburger (Mobile) -->
+        <button id="menu-toggle" class="md:hidden text-accent-900 text-2xl">
+          ☰
+        </button>
+
+        <!-- Menu (Desktop) -->
+        <ul id="nav-menu" class="hidden md:flex space-x-8 items-center">
+          <li>
+            <a
+              href="index.html"
+              class="font-semibold hover:text-primary-500 transition"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              class="font-semibold hover:text-primary-500 transition"
+              >Tentang Kami</a
+            >
+          </li>
+          <li>
+            <a
+              href="services.html"
+              class="font-semibold hover:text-primary-500 transition"
+              >Layanan</a
+            >
+          </li>
+          <li>
+            <a
+              href="calculator.html"
+              class="font-semibold hover:text-primary-500 transition"
+              >Kalkulator</a
+            >
+          </li>
+          <li>
+            <a
+              href="gallery.html"
+              class="font-semibold hover:text-primary-500 transition"
+              >Galeri</a
+            >
+          </li>
+          <li>
+            <a href="contact.html" class="btn btn-primary">Pesan Sekarang</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-nav"
+        class="hidden md:hidden bg-white border-t border-accent-100 p-4"
+      >
+        <ul class="space-y-3">
+          <li>
+            <a
+              href="index.html"
+              class="block font-semibold hover:text-primary-500"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href="about.html"
+              class="block font-semibold hover:text-primary-500"
+              >Tentang Kami</a
+            >
+          </li>
+          <li>
+            <a
+              href="services.html"
+              class="block font-semibold hover:text-primary-500"
+              >Layanan</a
+            >
+          </li>
+          <li>
+            <a
+              href="calculator.html"
+              class="block font-semibold hover:text-primary-500"
+              >Kalkulator</a
+            >
+          </li>
+          <li>
+            <a
+              href="gallery.html"
+              class="block font-semibold hover:text-primary-500"
+              >Galeri</a
+            >
+          </li>
+          <li>
+            <a
+              href="faq.html"
+              class="block font-semibold hover:text-primary-500"
+              >FAQ</a
+            >
+          </li>
+          <li>
+            <a
+              href="delivery.html"
+              class="block font-semibold hover:text-primary-500"
+              >Pengiriman</a
+            >
+          </li>
+          <li>
+            <a href="contact.html" class="btn btn-primary w-full text-center"
+              >Pesan Sekarang</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Promo Banner -->
+      <div
+        id="promo-banner"
+        class="bg-yellow-100 border-b-4 border-yellow-400 p-4 sticky top-20 z-40"
+      >
+        <div class="container-main flex items-center justify-between">
+          <p class="text-sm md:text-base font-semibold text-accent-900">
+            🎉 PROMO: Diskon 10% untuk pembelian >500 lembar!
+          </p>
+          <button
+            id="close-promo"
+            class="text-lg font-bold text-accent-900 hover:text-accent-700"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <section class="gradient-bg text-white py-20 md:py-32">
+        <div class="container-main">
+          <div class="max-w-2xl mb-8">
+            <h1
+              class="text-5xl md:text-7xl font-bold font-heading mb-4 leading-tight"
+            >
+              Solusi Fotocopy & ATK Terpercaya
+            </h1>
+            <p class="text-xl text-white opacity-90 mb-8">
+              Layanan cepat, berkualitas, dan terjangkau untuk kebutuhan
+              fotocopy, cetak warna, laminating, jilid, dan penjualan ATK Anda.
+            </p>
+          </div>
+
+          <!-- Business Hours Widget -->
+          <div class="mb-8" data-hours-widget></div>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col md:flex-row gap-4">
+            <a
+              href="./calculator.html"
+              class="btn text-lg bg-white text-primary-500 hover:bg-accent-100 font-bold"
+            >
+              🧮 Hitung Harga
+            </a>
+            <a
+              href="./services.html"
+              class="btn text-lg bg-primary-600 text-white hover:bg-primary-700 font-bold"
+            >
+              📋 Lihat Semua Layanan
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us Section -->
+      <section class="py-16 md:py-24 bg-accent-50">
+        <div class="container-main">
+          <h2 class="text-4xl font-bold text-center mb-16 font-heading">
+            Kenapa Memilih Kami?
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="card">
+              <div class="text-5xl mb-4">⚡</div>
+              <h3 class="text-2xl font-bold mb-3">Cepat & Efisien</h3>
+              <p class="text-accent-600">
+                Pengerjaan cepat tanpa mengorbankan kualitas. Estimasi waktu
+                yang akurat.
+              </p>
+            </div>
+            <div class="card">
+              <div class="text-5xl mb-4">👍</div>
+              <h3 class="text-2xl font-bold mb-3">Kualitas Terjamin</h3>
+              <p class="text-accent-600">
+                Menggunakan peralatan profesional dan bahan berkualitas tinggi.
+              </p>
+            </div>
+            <div class="card">
+              <div class="text-5xl mb-4">💰</div>
+              <h3 class="text-2xl font-bold mb-3">Harga Kompetitif</h3>
+              <p class="text-accent-600">
+                Harga terjangkau dengan diskon untuk pembelian dalam jumlah
+                besar.
+              </p>
+            </div>
+            <div class="card">
+              <div class="text-5xl mb-4">📦</div>
+              <h3 class="text-2xl font-bold mb-3">Layanan Pengiriman</h3>
+              <p class="text-accent-600">
+                Jangkauan Kota Tangerang dan sekitarnya dengan opsi express
+                tersedia.
+              </p>
+            </div>
+            <div class="card">
+              <div class="text-5xl mb-4">🤝</div>
+              <h3 class="text-2xl font-bold mb-3">Customer Service</h3>
+              <p class="text-accent-600">
+                Tim profesional siap membantu Anda via WhatsApp, telepon, dan
+                email.
+              </p>
+            </div>
+            <div class="card">
+              <div class="text-5xl mb-4">✅</div>
+              <h3 class="text-2xl font-bold mb-3">Lengkap & Mudah</h3>
+              <p class="text-accent-600">
+                One-stop solution untuk semua kebutuhan fotocopy dan ATK Anda.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Preview Section -->
+      <section class="py-16 md:py-24">
+        <div class="container-main">
+          <h2 class="text-4xl font-bold text-center mb-16 font-heading">
+            Layanan Kami
+          </h2>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8"
+          >
+            <div class="card hover:shadow-lg transition-shadow">
+              <div class="text-4xl mb-3">📄</div>
+              <h3 class="text-2xl font-bold mb-2">Fotocopy B/W</h3>
+              <p class="text-accent-600 mb-4">
+                Mulai dari Rp 80 per lembar (diskon untuk pembelian banyak)
+              </p>
+              <a
+                href="./calculator.html"
+                class="text-primary-500 font-semibold hover:text-primary-600"
+                >Hitung Harga →</a
+              >
+            </div>
+            <div class="card hover:shadow-lg transition-shadow">
+              <div class="text-4xl mb-3">🎨</div>
+              <h3 class="text-2xl font-bold mb-2">Cetak Warna</h3>
+              <p class="text-accent-600 mb-4">
+                Mulai dari Rp 350 per lembar dengan hasil vivid dan cerah
+              </p>
+              <a
+                href="./calculator.html"
+                class="text-primary-500 font-semibold hover:text-primary-600"
+                >Hitung Harga →</a
+              >
+            </div>
+            <div class="card hover:shadow-lg transition-shadow">
+              <div class="text-4xl mb-3">✨</div>
+              <h3 class="text-2xl font-bold mb-2">Laminating</h3>
+              <p class="text-accent-600 mb-4">
+                Rp 5.000 per lembar A4, menggunakan bahan glossy berkualitas
+              </p>
+              <a
+                href="./calculator.html"
+                class="text-primary-500 font-semibold hover:text-primary-600"
+                >Hitung Harga →</a
+              >
+            </div>
+            <div class="card hover:shadow-lg transition-shadow">
+              <div class="text-4xl mb-3">📚</div>
+              <h3 class="text-2xl font-bold mb-2">Jilid</h3>
+              <p class="text-accent-600 mb-4">
+                4 model jilid: Staples, Spiral, GBC, SoftCover. Cepat & rapi.
+              </p>
+              <a
+                href="./calculator.html"
+                class="text-primary-500 font-semibold hover:text-primary-600"
+                >Hitung Harga →</a
+              >
+            </div>
+            <div class="card hover:shadow-lg transition-shadow">
+              <div class="text-4xl mb-3">✏️</div>
+              <h3 class="text-2xl font-bold mb-2">Penjualan ATK</h3>
+              <p class="text-accent-600 mb-4">
+                Lengkap dari kertas, alat tulis, hingga perlengkapan kantor
+              </p>
+              <a
+                href="./services.html"
+                class="text-primary-500 font-semibold hover:text-primary-600"
+                >Lihat Detail →</a
+              >
+            </div>
+            <div
+              class="card hover:shadow-lg transition-shadow bg-gradient-to-br from-primary-50 to-accent-50 border-2 border-primary-200"
+            >
+              <div class="text-4xl mb-3">🎯</div>
+              <h3 class="text-2xl font-bold mb-2">Layanan Custom</h3>
+              <p class="text-accent-600 mb-4">
+                Butuh layanan khusus? Kami siap mewujudkan kebutuhan Anda
+              </p>
+              <a
+                href="./contact.html"
+                class="text-primary-500 font-semibold hover:text-primary-600"
+                >Hubungi Kami →</a
+              >
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="./services.html" class="btn btn-primary text-lg">
+              Lihat Semua Layanan & Harga Detail
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section class="py-16 md:py-24 bg-accent-50">
+        <div class="container-main">
+          <h2 class="text-4xl font-bold text-center mb-16 font-heading">
+            Testimoni Pelanggan
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="card">
+              <div class="text-2xl mb-3">⭐⭐⭐⭐⭐</div>
+              <p class="text-accent-600 mb-4 italic">
+                "Pelayanan cepat, hasil bagus, dan harganya sangat terjangkau.
+                Saya sangat puas!"
+              </p>
+              <p class="font-bold">- Budi Santoso</p>
+              <p class="text-sm text-accent-500">PT Maju Jaya</p>
+            </div>
+            <div class="card">
+              <div class="text-2xl mb-3">⭐⭐⭐⭐⭐</div>
+              <p class="text-accent-600 mb-4 italic">
+                "Kualitas fotocopy terbaik yang pernah saya lihat. Akan jadi
+                langganan tetap kami."
+              </p>
+              <p class="font-bold">- Siti Nurhaliza</p>
+              <p class="text-sm text-accent-500">Universitas Negeri</p>
+            </div>
+            <div class="card">
+              <div class="text-2xl mb-3">⭐⭐⭐⭐⭐</div>
+              <p class="text-accent-600 mb-4 italic">
+                "Pengiriman cepat dan produk sesuai order. Rekomendasi buat
+                setiap orang!"
+              </p>
+              <p class="font-bold">- Ahmad Wijaya</p>
+              <p class="text-sm text-accent-500">Perusahaan Printing</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Teaser Section -->
+      <section class="py-16 md:py-24">
+        <div class="container-main">
+          <h2 class="text-4xl font-bold text-center mb-16 font-heading">
+            Pertanyaan Umum
+          </h2>
+          <div class="max-w-3xl mx-auto space-y-4 mb-8">
+            <details class="group">
+              <summary
+                class="flex cursor-pointer items-center justify-between bg-accent-100 p-4 rounded-lg font-semibold hover:bg-accent-200 transition"
+              >
+                Bagaimana cara memesan?
+                <span
+                  class="transform group-open:rotate-180 transition-transform"
+                  >▼</span
+                >
+              </summary>
+              <p class="p-4 text-accent-600">
+                Anda bisa memesan melalui WhatsApp (+62 821-2459-0919), telepon
+                langsung, atau menggunakan form pemesanan di website kami. Tim
+                kami siap membantu Anda.
+              </p>
+            </details>
+            <details class="group">
+              <summary
+                class="flex cursor-pointer items-center justify-between bg-accent-100 p-4 rounded-lg font-semibold hover:bg-accent-200 transition"
+              >
+                Apakah ada diskon untuk pembelian banyak?
+                <span
+                  class="transform group-open:rotate-180 transition-transform"
+                  >▼</span
+                >
+              </summary>
+              <p class="p-4 text-accent-600">
+                Ya! Kami memberikan diskon hingga 10% untuk pembelian fotocopy
+                >500 lembar dan diskon khusus untuk pembelian dalam jumlah besar
+                lainnya.
+              </p>
+            </details>
+            <details class="group">
+              <summary
+                class="flex cursor-pointer items-center justify-between bg-accent-100 p-4 rounded-lg font-semibold hover:bg-accent-200 transition"
+              >
+                Apakah ada layanan pengiriman?
+                <span
+                  class="transform group-open:rotate-180 transition-transform"
+                  >▼</span
+                >
+              </summary>
+              <p class="p-4 text-accent-600">
+                Ya, kami melayani pengiriman ke seluruh Kota Tangerang gratis
+                untuk pembelian >Rp 100.000. Ada juga opsi express dengan biaya
+                tambahan.
+              </p>
+            </details>
+            <details class="group">
+              <summary
+                class="flex cursor-pointer items-center justify-between bg-accent-100 p-4 rounded-lg font-semibold hover:bg-accent-200 transition"
+              >
+                Berapa lama estimasi pengerjaan?
+                <span
+                  class="transform group-open:rotate-180 transition-transform"
+                  >▼</span
+                >
+              </summary>
+              <p class="p-4 text-accent-600">
+                Estimasi bergantung pada jenis layanan. Fotocopy 30min-1jam,
+                cetak warna 1-2jam, laminating 30min-1jam, jilid 2-4jam. Ada
+                juga opsi express.
+              </p>
+            </details>
+          </div>
+          <div class="text-center">
+            <a href="./faq.html" class="btn btn-secondary">
+              Lihat Semua FAQ →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA Section -->
+      <section class="gradient-bg text-white py-16 md:py-24">
+        <div class="container-main text-center">
+          <h2 class="text-4xl font-bold font-heading mb-6">Siap Memulai?</h2>
+          <p class="text-xl opacity-90 mb-8">
+            Hubungi kami hari ini untuk konsultasi gratis dan penawaran terbaik
+          </p>
+          <div class="flex flex-col md:flex-row gap-4 justify-center">
+            <a
+              href="https://wa.me/6282124590919"
+              target="_blank"
+              class="btn text-lg bg-white text-primary-500 hover:bg-accent-100 font-bold"
+            >
+              💬 Chat WhatsApp
+            </a>
+            <a
+              href="./contact.html"
+              class="btn text-lg bg-primary-600 text-white hover:bg-primary-700 font-bold"
+            >
+              📝 Form Pemesanan
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-accent-900 text-white py-12 mt-16">
+      <div class="container-main">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <!-- About Section -->
+          <div>
+            <h3 class="text-xl font-bold mb-4">Warung Fotocopy</h3>
+            <p class="text-accent-200 mb-4">
+              Solusi lengkap fotocopy & ATK termurah dengan kualitas terjamin.
+            </p>
+            <div class="flex space-x-4">
+              <a href="#" class="text-2xl hover:text-primary-500 transition"
+                >📘</a
+              >
+              <a href="#" class="text-2xl hover:text-primary-500 transition"
+                >📷</a
+              >
+              <a href="#" class="text-2xl hover:text-primary-500 transition"
+                >🎵</a
+              >
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Navigasi</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="about.html"
+                  class="text-accent-200 hover:text-primary-500 transition"
+                  >Tentang Kami</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="text-accent-200 hover:text-primary-500 transition"
+                  >Layanan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="faq.html"
+                  class="text-accent-200 hover:text-primary-500 transition"
+                  >FAQ</a
+                >
+              </li>
+              <li>
+                <a
+                  href="delivery.html"
+                  class="text-accent-200 hover:text-primary-500 transition"
+                  >Pengiriman</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-accent-200 hover:text-primary-500 transition"
+                  >Kontak</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Section -->
+          <div>
+            <h4 class="text-lg font-bold mb-4">Hubungi Kami</h4>
+            <p class="text-accent-200 mb-2">📞 +62 821-2459-0919</p>
+            <p class="text-accent-200 mb-2">✉️ iqbalfahrozi284@gmail.com</p>
+            <p class="text-accent-200 mb-2">📍 Kota Tangerang</p>
+            <p class="text-accent-200">⏰ Senin-Sabtu: 08:00-22:00</p>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-accent-700 pt-8 text-center">
+          <p class="text-accent-200">
+            &copy; 2024 Warung Fotocopy. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./assets/js/config.js"></script>
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/whatsapp-widget.js"></script>
+  </body>
+</html>

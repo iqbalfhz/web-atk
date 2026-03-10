@@ -1,0 +1,25 @@
+{
+  "name": "warfot-website",
+  "version": "1.0.0",
+  "description": "Warung Fotocopy - Company Profile & Service Catalog Website",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "fotocopy",
+    "atk",
+    "printing",
+    "laminating",
+    "binding"
+  ],
+  "author": "Warung Fotocopy",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.24",
+    "autoprefixer": "^10.4.14"
+  }
+}

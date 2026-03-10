@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Components */
+
+@layer components {
+  /* Button Styles */
+  .btn {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-200 inline-block;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-500 text-white hover:bg-primary-600 active:bg-primary-700;
+  }
+
+  .btn-secondary {
+    @apply btn bg-white text-primary-500 border-2 border-primary-500 hover:bg-primary-50;
+  }
+
+  .btn-outline {
+    @apply btn bg-transparent border-2 border-primary-500 text-primary-500 hover:bg-primary-50;
+  }
+
+  /* Card Component */
+  .card {
+    @apply bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200 p-6;
+  }
+
+  .card-compact {
+    @apply card p-4;
+  }
+
+  /* Section Header */
+  .section-header {
+    @apply text-center mb-12;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold font-heading text-accent-900 mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-accent-600 max-w-2xl mx-auto;
+  }
+
+  /* Links */
+  .link-primary {
+    @apply text-primary-500 hover:text-primary-600 underline;
+  }
+
+  /* Forms */
+  .input-field {
+    @apply w-full px-4 py-2 border-2 border-accent-100 rounded-lg focus:outline-none focus:border-primary-500 transition-colors;
+  }
+
+  .label-field {
+    @apply block text-sm font-semibold text-accent-900 mb-2;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-semibold;
+  }
+
+  .badge-primary {
+    @apply badge bg-primary-100 text-primary-700;
+  }
+
+  .badge-success {
+    @apply badge bg-green-100 text-green-700;
+  }
+}
+
+/* Typography */
+@layer base {
+  h1 {
+    @apply text-4xl md:text-5xl font-bold font-heading text-accent-900;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl font-bold font-heading text-accent-900;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl font-bold font-heading text-accent-900;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl font-semibold font-heading text-accent-900;
+  }
+
+  p {
+    @apply text-base text-accent-600 leading-relaxed;
+  }
+}
+
+/* Utility Classes */
+.container-main {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #e41e3f 0%, #c41e3a 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #e41e3f 0%, #c41e3a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+
+  @keyframes pulse {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+
+  .animate-pulse {
+    animation: pulse 2s infinite;
+  }
+}
+
+/* Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection Color */
+::selection {
+  @apply bg-primary-500 text-white;
+}

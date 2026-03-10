@@ -1,0 +1,22 @@
+# Robots.txt for Warung Fotocopy Website
+
+# Allow all search engines
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+
+# Crawl delay to reduce server load (in seconds)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://warungfotocopy.com/sitemap.xml
