@@ -274,18 +274,36 @@ git push -u origin main
 # Site will be live at: https://{username}.github.io/warung-fotocopy-website
 ```
 
-### Option 2: Netlify (Better for Form Handling)
+### Option 2: Netlify (Better for Form Handling) ⭐ YANG SAYA REKOMENDASIKAN
+
+**Via Drag & Drop (Termudah):**
+
+1. Buka https://app.netlify.com/drop
+2. Drag-n-drop folder `web-atk/` ke halaman Netlify
+3. Website langsung live! Domain otomatis: `xxx.netlify.app`
+4. (Optional) Set custom domain di Netlify dashboard
+
+**Via GitHub (Untuk Auto-Deploy):**
+
+1. Push repo ke GitHub: `git push origin main`
+2. Di GitHub, buat Personal Access Token (Settings > Developer settings > Tokens)
+3. Buka https://app.netlify.com > Connect repository
+4. Pilih repo `warung-fotocopy-website`
+5. Build settings:
+   - Build command: `npm run build`
+   - Publish directory: `.` (root)
+6. Deploy!
+7. Setiap push ke GitHub, Netlify otomatis build & deploy
+
+**Via Netlify CLI:**
 
 ```bash
-# 1. Install Netlify CLI
 npm install -g netlify-cli
-
-# 2. Login & deploy
-netlify login
-netlify deploy --prod
-
-# 3. Set custom domain in Netlify dashboard (optional)
+netlify login       # Login via browser
+netlify deploy --prod    # Deploy production
 ```
+
+**Rekomendasi saya:** Gunakan Drag & Drop untuk cepat, atau GitHub untuk auto-deploy jika sering update.
 
 ### Option 3: Traditional Hosting (Bluehost, etc.)
 
