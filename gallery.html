@@ -85,20 +85,269 @@
 
       <section class="py-16 md:py-24">
         <div class="container-main">
-          <div class="text-center py-12">
-            <div class="text-6xl mb-4">🖼️</div>
-            <h2 class="text-3xl font-bold mb-4">Galeri Portfolio</h2>
-            <p class="text-accent-600 text-lg mb-8 max-w-xl mx-auto">
-              Portfolio kami akan segera diperbarui dengan hasil-hasil terbaik
-              dari berbagai proyek. Hubungi kami untuk melihat lebih banyak
-              contoh hasil kerja kami.
-            </p>
-            <a href="https://wa.me/6282124590919" class="btn btn-primary"
-              >💬 Tanya Hasil Kerja Kami</a
+          <!-- Category Filter -->
+          <div class="flex flex-wrap justify-center gap-3 mb-12">
+            <button
+              class="filter-btn btn btn-primary text-sm"
+              data-filter="all"
             >
+              Semua
+            </button>
+            <button
+              class="filter-btn btn btn-secondary text-sm"
+              data-filter="fotocopy"
+            >
+              Fotocopy
+            </button>
+            <button
+              class="filter-btn btn btn-secondary text-sm"
+              data-filter="cetak-warna"
+            >
+              Cetak Warna
+            </button>
+            <button
+              class="filter-btn btn btn-secondary text-sm"
+              data-filter="finishing"
+            >
+              Finishing
+            </button>
+          </div>
+
+          <!-- Gallery Grid -->
+          <div
+            class="gallery-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12"
+          >
+            <!-- Fotocopy BW Project 1 -->
+            <div
+              class="gallery-item group card p-0 overflow-hidden"
+              data-category="fotocopy"
+            >
+              <div
+                class="bg-gradient-to-br from-gray-200 to-gray-300 h-64 flex items-center justify-center relative overflow-hidden"
+              >
+                <div class="text-8xl">📄</div>
+                <div
+                  class="absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity flex items-center justify-center"
+                >
+                  <p class="text-white font-bold text-center">
+                    Fotocopy Dokumen Korporat
+                  </p>
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg mb-2">
+                  Fotocopy B/W - Dokumen Kantor
+                </h3>
+                <p class="text-accent-600 text-sm mb-3">
+                  2,500 lembar fotocopy hitam putih untuk dokumentasi perusahaan
+                </p>
+                <div class="flex gap-2">
+                  <span class="badge badge-primary text-xs">Fotocopy</span>
+                  <span class="badge badge-secondary text-xs">Bulk</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Fotocopy BW Project 2 -->
+            <div
+              class="gallery-item group card p-0 overflow-hidden"
+              data-category="fotocopy"
+            >
+              <div
+                class="bg-gradient-to-br from-gray-200 to-gray-300 h-64 flex items-center justify-center relative overflow-hidden"
+              >
+                <div class="text-8xl">📋</div>
+                <div
+                  class="absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity flex items-center justify-center"
+                >
+                  <p class="text-white font-bold text-center">
+                    Fotocopy Desain Grafis
+                  </p>
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg mb-2">
+                  Fotocopy B/W - Makalah Akademik
+                </h3>
+                <p class="text-accent-600 text-sm mb-3">
+                  500 lembar fotocopy untuk kebutuhan akademik universitas
+                </p>
+                <div class="flex gap-2">
+                  <span class="badge badge-primary text-xs">Fotocopy</span>
+                  <span class="badge badge-secondary text-xs">Akademik</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cetak Warna Project 1 -->
+            <div
+              class="gallery-item group card p-0 overflow-hidden"
+              data-category="cetak-warna"
+            >
+              <div
+                class="bg-gradient-to-br from-red-200 via-yellow-200 to-blue-200 h-64 flex items-center justify-center relative overflow-hidden"
+              >
+                <div class="text-8xl">🎨</div>
+                <div
+                  class="absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity flex items-center justify-center"
+                >
+                  <p class="text-white font-bold text-center">
+                    Cetak Warna Premium
+                  </p>
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg mb-2">
+                  Cetak Warna - Brosur & Poster
+                </h3>
+                <p class="text-accent-600 text-sm mb-3">
+                  200 lembar cetak warna A4 untuk kampanye marketing
+                </p>
+                <div class="flex gap-2">
+                  <span class="badge badge-success text-xs">Cetak Warna</span>
+                  <span class="badge badge-secondary text-xs">Marketing</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cetak Warna Project 2 -->
+            <div
+              class="gallery-item group card p-0 overflow-hidden"
+              data-category="cetak-warna"
+            >
+              <div
+                class="bg-gradient-to-br from-purple-200 via-pink-200 to-yellow-200 h-64 flex items-center justify-center relative overflow-hidden"
+              >
+                <div class="text-8xl">🖼️</div>
+                <div
+                  class="absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity flex items-center justify-center"
+                >
+                  <p class="text-white font-bold text-center">Desain Kreatif</p>
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg mb-2">
+                  Cetak Warna - Kartu Nama & Flyer
+                </h3>
+                <p class="text-accent-600 text-sm mb-3">
+                  500 pcs kartu nama + 300 lembar flyer warna-warni
+                </p>
+                <div class="flex gap-2">
+                  <span class="badge badge-success text-xs">Cetak Warna</span>
+                  <span class="badge badge-secondary text-xs">Brand</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Laminating Project -->
+            <div
+              class="gallery-item group card p-0 overflow-hidden"
+              data-category="finishing"
+            >
+              <div
+                class="bg-gradient-to-br from-green-200 to-teal-200 h-64 flex items-center justify-center relative overflow-hidden"
+              >
+                <div class="text-8xl">✨</div>
+                <div
+                  class="absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity flex items-center justify-center"
+                >
+                  <p class="text-white font-bold text-center">
+                    Laminating Glossy
+                  </p>
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg mb-2">
+                  Laminating - Dokumen Premium
+                </h3>
+                <p class="text-accent-600 text-sm mb-3">
+                  100 lembar dokumen A4 dengan laminating glossy glossy
+                </p>
+                <div class="flex gap-2">
+                  <span class="badge badge-warning text-xs">Finishing</span>
+                  <span class="badge badge-secondary text-xs">Premium</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jilid Project -->
+            <div
+              class="gallery-item group card p-0 overflow-hidden"
+              data-category="finishing"
+            >
+              <div
+                class="bg-gradient-to-br from-orange-200 to-red-200 h-64 flex items-center justify-center relative overflow-hidden"
+              >
+                <div class="text-8xl">📚</div>
+                <div
+                  class="absolute inset-0 bg-black opacity-0 group-hover:opacity-60 transition-opacity flex items-center justify-center"
+                >
+                  <p class="text-white font-bold text-center">
+                    Jilid Profesional
+                  </p>
+                </div>
+              </div>
+              <div class="p-4">
+                <h3 class="font-bold text-lg mb-2">
+                  Jilid - Skripsi & Makalah
+                </h3>
+                <p class="text-accent-600 text-sm mb-3">
+                  50 buku jilid untuk skripsi dengan cover hardcover
+                </p>
+                <div class="flex gap-2">
+                  <span class="badge badge-warning text-xs">Finishing</span>
+                  <span class="badge badge-secondary text-xs">Akademik</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Section -->
+          <div class="bg-primary-50 rounded-lg p-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">
+              Lihat Hasil Kerja Kami Lebih Dekat
+            </h2>
+            <p class="text-accent-600 text-lg mb-6 max-w-2xl mx-auto">
+              Portfolio di atas menunjukkan beberapa proyek kami. Untuk melihat
+              lebih banyak contoh hasil kerja dan diskusi tentang proyek Anda,
+              hubungi kami melalui WhatsApp.
+            </p>
+            <a
+              href="https://wa.me/6282124590919"
+              target="_blank"
+              class="btn btn-primary text-lg"
+            >
+              💬 Tanya Hasil Work Kami di WhatsApp
+            </a>
           </div>
         </div>
       </section>
+
+      <script>
+        // Gallery Filter Functionality
+        document.querySelectorAll(".filter-btn").forEach((btn) => {
+          btn.addEventListener("click", function () {
+            const filter = this.dataset.filter;
+
+            // Update active button
+            document.querySelectorAll(".filter-btn").forEach((b) => {
+              b.classList.remove("btn-primary");
+              b.classList.add("btn-secondary");
+            });
+            this.classList.remove("btn-secondary");
+            this.classList.add("btn-primary");
+
+            // Filter items
+            document.querySelectorAll(".gallery-item").forEach((item) => {
+              if (filter === "all" || item.dataset.category === filter) {
+                item.style.display = "block";
+              } else {
+                item.style.display = "none";
+              }
+            });
+          });
+        });
+      </script>
     </main>
 
     <footer class="bg-accent-900 text-white py-12">
